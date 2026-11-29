@@ -1,0 +1,77 @@
+{
+  "version": 5,
+  "conversationOrder": [
+    "conv_r0z49ubwr"
+  ],
+  "activeConversationId": "conv_r0z49ubwr",
+  "messageHistory": [
+    {
+      "content": "so I would like to write a papaer for NIME conference  about PHUCK. Paers titled (provisory) \"What da PhucK? What happens when the Pharo music ecosystem adopts ChucK\" - I will take care of writing why and what that comes from but I need you to read here: /Users/domenicocipriani/Documents/Pharo/images/Pharo 14.0 - JUGGLER/pharo-local/iceberg/lucretiomsp/Phuck and make me a 2 pages draft of what we did in terms of c shim and lang",
+      "attachments": []
+    }
+  ],
+  "metadata": {
+    "hasScannedAIFiles": true
+  },
+  "windowStates": {
+    "main": {
+      "x": 75,
+      "y": 125,
+      "width": 1279,
+      "height": 799,
+      "hasPos": true,
+      "maximised": false,
+      "fullscreen": false,
+      "ui": {
+        "juggler-window-zoom": 90
+      }
+    }
+  },
+  "ui": {
+    "juggler-guidance": {
+      "dismissed": {},
+      "started": {
+        "slash-commands": 1794823763955
+      },
+      "teachDismissals": 0
+    }
+  },
+  "boards": {
+    "main": {
+      "id": "main",
+      "seeded": true,
+      "pins": [
+        {
+          "id": "pin_mx2a8bu0_yrmzemhv",
+          "type": "plan",
+          "config": {},
+          "addedAt": "2026-11-29T20:19:04Z"
+        },
+        {
+          "id": "pin_mx2a8bu0_rqkry92y",
+          "type": "todo",
+          "config": {},
+          "addedAt": "2026-11-29T20:19:04Z"
+        },
+        {
+          "id": "pin_mx2a8bu0_d2b6eaoo",
+          "type": "git",
+          "config": {},
+          "addedAt": "2026-11-29T20:19:04Z"
+        },
+        {
+          "id": "pin_mx2a8bu0_p3mkiy0z",
+          "type": "tasks",
+          "config": {},
+          "addedAt": "2026-11-29T20:19:04Z"
+        },
+        {
+          "id": "pin_mx2a8bu0_yq7fc7wk",
+          "type": "memory",
+          "config": {},
+          "addedAt": "2026-11-29T20:19:04Z"
+        }
+      ]
+    }
+  }
+}
